@@ -1,2 +1,3 @@
-Welcome to the GenomeAnalysis wiki!
-This repository was created for the Genome Analysis (1MB462) course at Uppsala University.
+Welcome to the GenomeAnalysis wiki! This repository was created for the Genome Analysis (1MB462) course at Uppsala University.
+
+This project partially replicates the results of [Tean Teh et al.'s paper 'The draft genome of tropical fruit durian (Durio zibethinus)'](https://doi.org/10.1038/ng.3972). Using DNA long- and short-reads, as well as RNA-seq data, part of the genome of the _Durio zibethinus_ was assembled and annotated using various tools. Additionally, expression analysis was performed using a DESeq model and a PCA analysis.
